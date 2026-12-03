@@ -140,7 +140,7 @@ document.addEventListener("DOMContentLoaded", () => {
     }
 
   ];
-
+https://collection.cloudinary.com/dlcsihevy/0d7c5c03d52dfba8a85557fcba4916c8
 
   /* =======================================================
      BASE DE DATOS DE PRODUCTOS
@@ -155,6 +155,12 @@ document.addEventListener("DOMContentLoaded", () => {
   ===================================================== */
 
   cocteles: [
+     {
+      name: "Soda saborizada con licor ",
+      description: "Lychee (lychee y juniper de rosas) o tropical (maracuyá y juniper de coco), acompañados de licor a elección (vodka o ginebra).",
+      price: "$15.450",
+      image: " https://res.cloudinary.com/dlcsihevy/image/upload/v1796328951/file_00000000689881f5a235deb8e989ea9a_uxxroz.png "
+    },
     {
       name: "Margarita",
       description: "Tequila, triple sec y limón - FRESA, MARACUYA, CEREZA.",
@@ -253,16 +259,22 @@ document.addEventListener("DOMContentLoaded", () => {
   ===================================================== */
 
   bebidas_sin_alcohol: [
-    {
+     {
       name: "Soda saborizada",
       description: "Maracuyá o fresa.",
       price: "$15.450",
       image: "productos_imagenes/cocteleria/insertarnombre"
     },
     {
+      name: "Soda saborizada ",
+      description: "Lychee (lychee y juniper de rosas) o tropical (maracuyá y juniper de coco).",
+      price: "$15.450",
+      image: " https://res.cloudinary.com/dlcsihevy/image/upload/v1796328526/file_00000000ce9481f59dca2ab693fb1daa_py6rbe.png "
+    },
+    {
       name: "Punch citrico",
       description: "Maracuya, piña, soda y naranja.",
-      price: "$15.450",
+      price: "$17.250",
       image: "productos_imagenes/cocteleria/insertarnombre"
     },
     {
