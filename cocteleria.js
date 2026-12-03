@@ -140,7 +140,6 @@ document.addEventListener("DOMContentLoaded", () => {
     }
 
   ];
-https://collection.cloudinary.com/dlcsihevy/0d7c5c03d52dfba8a85557fcba4916c8
 
   /* =======================================================
      BASE DE DATOS DE PRODUCTOS
