@@ -157,7 +157,7 @@ document.addEventListener("DOMContentLoaded", () => {
      {
       name: "Soda saborizada con licor ",
       description: "Lychee (lychee y juniper de rosas) o tropical (maracuyá y juniper de coco), acompañados de licor a elección (vodka o ginebra).",
-      price: "$15.450",
+      price: "$29750",
       image: " https://res.cloudinary.com/dlcsihevy/image/upload/v1796328951/file_00000000689881f5a235deb8e989ea9a_uxxroz.png "
     },
     {
